@@ -1,0 +1,44 @@
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Environment files
+
+.env
+
+# Dataset files
+
+*.tsv
+*.csv
+*.zip
+
+# Cache files
+
+*.pkl
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+
+venv/
+env/
+
+# Kaggle files
+
+/kaggle/input/
+
+# Large outputs
+
+*.png
+*.jpg
+*.jpeg
